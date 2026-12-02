@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sign In</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <form id="loginForm">
+    <label for="login">Your login:</label>
+    <input type="text" id="login" required>
+
+    <label for="password">Your password:</label>
+    <input type="password" id="password" required>
+
+    <div class="remember">
+      <label for="remember">Remember me</label>
+      <input type="checkbox" id="remember">
+    </div>
+
+    <button type="button" onclick="greet()">Sign In</button>
+  </form>
+
+    <div id="result"></div>
+
+</body>
+
+<script src="main.js"></script>
+
+</html>
