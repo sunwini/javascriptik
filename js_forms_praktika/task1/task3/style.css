@@ -1,0 +1,97 @@
+
+/* я не уважаю css хоть убєйтє, тому thanks god for аішку яка сдєлає це за мене */
+
+
+body {
+    font-family: Arial, sans-serif;
+    background: #f4f1ec;
+    color: #333;
+    margin: 0;
+    padding: 30px 15px;
+}
+
+.form-box,
+.result-box {
+    background: #8edb9e;
+    max-width: 600px;
+    margin: 0 auto 25px;
+    padding: 25px;
+    border-radius: 8px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+label {
+    display: block;
+    margin-top: 12px;
+    margin-bottom: 4px;
+    font-weight: bold;
+    font-size: 14px;
+}
+
+input {
+    width: 100%;
+    box-sizing: border-box;
+    padding: 9px;
+    border: 1px solid #cceacf;
+    border-radius: 4px;
+    font-size: 14px;
+}
+
+.options {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 4px 16px;
+}
+
+.options label {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+  margin: 0;
+  font-weight: normal;
+}
+
+.options input {
+  width: auto;
+}
+
+button {
+    width: 100%;
+    margin-top: 20px;
+    padding: 10px;
+    background: #609f76;
+    border: none;
+    border-radius: 4px;
+    font-size: 15px;
+    cursor: pointer;
+}
+
+button:hover {
+    background: #48825c;
+}
+
+.result-box {
+    overflow-x: auto;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    background: #cceacf;
+}
+
+th,
+td {
+    border: 1px solid #aad1ae;
+    padding: 8px 12px;
+    text-align: left;
+    font-size: 14px;
+}
+
+th {
+    background: #cceacf;
+}
+
+tr:nth-child(even) td {
+    background: #d7f1da;
+}
